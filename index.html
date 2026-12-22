@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link rel="manifest" href="manifest.json">
+        <meta name="theme-color" content="#2196f3">
+        <link rel="stylesheet" href="style.css">
+        <title>My site</title>
+    </head>
+    <body>
+        <p class="k" id="k">back↪️</p>
+        <div id="d">
+            <form id="myform">
+                <label for="name">User name:</label>
+                <input type="text" name="name" id="name" placeholder="Enter your name" class="userName"required><hr>
+                <label for="age">User age:</label>
+                <input type="number" name="age" id="age" placeholder="Enter your age" class="userAge" required><hr>
+                <label for="date">User birthday:</label>
+                <input type="date" name="birth" id="date" placeholder="Your birthday"required class="userBirthday"><hr>
+                <label for="password">Account password:</label>
+                <input type="password" name="pass" id="password" placeholder="Enter the password"required class="password"><hr>
+                <input id="su" type="submit" class="send">
+                <p class="e" id="v">🚨please fill out all field</p>
+            </form>
+        </div><br><br>
+        <header>
+            <br>
+            <pre id="result" class="res"></pre>
+            <h1 class="we" id="w">Welcome in our program</h1>
+        </header><br><br><br>
+            <p class="a" id="i">Click her ⤵️</p>
+             <pre id="r" class="f">   👋
+ welcome</pre>
+        <script src="main.js"></script>
+        <script>
+            if ("serviceWorker" in navigator) {
+              navigator.serviceWorker.register("./sw.js");
+            }
+        </script>
+    </body>
+</html>

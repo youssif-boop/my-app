@@ -1,0 +1,16 @@
+
+{
+  "name": "My Project",
+  "short_name": "MyApp",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#2196f3",
+  "icons": [
+    {
+      "src": "./icon.jpg",
+      "sizes": "447x447",
+      "type": "image/jpeg"
+    }
+  ]
+}
